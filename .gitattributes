@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep the submission CSV + probability JSONs byte-exact (LF) on every OS,
+# so Route A stays byte-identical even on a Windows checkout.
+*.csv text eol=lf
+*.json text eol=lf

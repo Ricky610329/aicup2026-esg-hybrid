@@ -1,0 +1,10 @@
+# Secrets — never commit
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+
+# NOTE: results/test_nano/ is intentionally committed — it ships the #5k base
+# (merged_test_v5k.json, consumed by build_v5o.py) and the reference
+# submission_v5o.csv, so Route A reproduces after a plain `git clone`.

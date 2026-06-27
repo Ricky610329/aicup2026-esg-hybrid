@@ -1,0 +1,4 @@
+# Route: ① agent/ (LLM pipeline) — reasoning-bound fields
+# Python 3.10+ recommended.
+openai
+python-dotenv

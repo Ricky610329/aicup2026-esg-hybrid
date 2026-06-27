@@ -1,0 +1,7 @@
+# Route: ② encoder/ (fine-tuned Chinese-encoder discriminators) — convention-bound fields
+# Training is run on Colab (A100/H100). These pin the runtime libraries.
+# Python 3.10+ recommended.
+torch
+transformers
+scikit-learn
+numpy
