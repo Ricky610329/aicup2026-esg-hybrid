@@ -5,3 +5,6 @@
 # so Route A stays byte-identical even on a Windows checkout.
 *.csv text eol=lf
 *.json text eol=lf
+
+# PDFs are binary — never normalize line endings
+*.pdf binary
